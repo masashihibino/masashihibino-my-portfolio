@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>イマドキインフォ | 外壁の赤外線調査（名古屋）</title>
+<meta name="description" content="名古屋市中川区の外壁赤外線調査。撮影から資料づくりまで引き受け、管理会社様・建築士事務所様の手間と足場代を減らします。">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root { --navy:#16213e; --orange:#e8742a; --text:#222; --sub:#666; --line:#e3e6ec; --pale:#f6f7f9; }
+  html { scroll-behavior: smooth; }
+  body { font-family: 'Noto Sans JP', sans-serif; color: var(--text); background: #fff; line-height: 1.8; font-size: 16px; }
+  a { color: inherit; }
+  .wrap { max-width: 960px; margin: 0 auto; padding: 0 24px; }
+  section { padding: 72px 0; }
+  section + section { border-top: 1px solid var(--line); }
+  h2 { font-size: 26px; color: var(--navy); margin-bottom: 28px; line-height: 1.4; }
+
+  /* nav */
+  nav { position: sticky; top: 0; z-index: 10; background: rgba(255,255,255,.95); border-bottom: 1px solid var(--line); }
+  nav .wrap { display: flex; justify-content: space-between; align-items: center; height: 64px; }
+  .logo { display: flex; align-items: center; gap: 10px; font-weight: 700; color: var(--navy); text-decoration: none; }
+  .logo img { width: 36px; height: 36px; }
+  nav ul { display: flex; gap: 28px; list-style: none; font-size: 14px; }
+  nav ul a { text-decoration: none; color: var(--sub); }
+  nav ul a:hover { color: var(--navy); }
+
+  /* hero */
+  .hero { padding: 88px 0 80px; }
+  .hero h1 { font-size: clamp(30px, 5vw, 46px); color: var(--navy); line-height: 1.4; margin-bottom: 20px; }
+  .hero h1 em { font-style: normal; color: var(--orange); }
+  .hero p { font-size: 17px; color: var(--sub); max-width: 600px; margin-bottom: 36px; }
+  .btns { display: flex; gap: 12px; flex-wrap: wrap; }
+  .btn { display: inline-block; padding: 13px 26px; border-radius: 6px; font-weight: 700; font-size: 15px; text-decoration: none; background: var(--navy); color: #fff; }
+  .btn.ghost { background: #fff; color: var(--navy); border: 1.5px solid var(--navy); }
+
+  /* merits */
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+  .card { border: 1px solid var(--line); border-radius: 8px; padding: 28px; }
+  .card .who { font-size: 13px; font-weight: 700; color: var(--orange); }
+  .card h3 { font-size: 19px; color: var(--navy); margin: 4px 0 14px; }
+  .card ul { list-style: none; }
+  .card li { padding-left: 18px; position: relative; margin-bottom: 8px; font-size: 15px; }
+  .card li::before { content: ""; position: absolute; left: 0; top: .75em; width: 7px; height: 7px; border-radius: 50%; background: var(--orange); }
+
+  .cases { display: grid; gap: 28px; }
+  .case img { width: 100%; border: 1px solid var(--line); border-radius: 6px; display: block; }
+  .case p { font-size: 14px; color: var(--sub); margin-top: 8px; }
+  .case b { color: var(--navy); }
+  .case-row { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+  .lead { color: var(--sub); margin: -12px 0 28px; font-size: 15px; }
+  .steps { list-style: none; display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; counter-reset: s; }
+  .steps li { background: var(--pale); border-radius: 6px; padding: 18px 16px; font-size: 14px; color: var(--sub); }
+  .steps li::before { counter-increment: s; content: "STEP " counter(s); display: block; font-size: 12px; font-weight: 700; color: var(--orange); }
+  .steps b { display: block; font-size: 16px; color: var(--navy); margin-bottom: 4px; }
+  /* price */
+  .price { display: grid; grid-template-columns: 220px 1fr; gap: 32px; align-items: start; }
+  .price img { width: 100%; border: 1px solid var(--line); border-radius: 6px; }
+  .big { font-size: 15px; color: var(--sub); }
+  .big b { display: block; font-size: 34px; color: var(--navy); line-height: 1.3; }
+  .big b span { color: var(--orange); }
+  .price dl { margin: 20px 0 28px; font-size: 15px; }
+  .price dt { font-weight: 700; color: var(--navy); }
+  .price dd { margin-bottom: 10px; color: var(--sub); }
+  .docs { margin-top: 36px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+  .doc { display: block; border: 1px solid var(--line); border-radius: 6px; padding: 16px; text-decoration: none; font-size: 14px; }
+  .doc b { display: block; color: var(--navy); font-size: 15px; }
+  .doc span { color: var(--sub); }
+
+  /* about */
+  .facts { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 10px 32px; font-size: 15px; }
+  .facts li { border-bottom: 1px solid var(--line); padding: 8px 0; }
+  .facts small { display: block; color: var(--sub); font-size: 13px; }
+  .gallery { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-top: 40px; }
+  .gallery figcaption { font-size: 12px; color: var(--sub); margin-top: 4px; }
+  .gallery img { width: 100%; aspect-ratio: 4/3; object-fit: cover; border-radius: 4px; }
+  .note { font-size: 14px; color: var(--sub); margin-top: 12px; }
+
+  .profile { display: grid; grid-template-columns: 150px 1fr; gap: 28px; align-items: start; }
+  .profile img { width: 150px; border-radius: 6px; }
+  .profile .name { font-size: 20px; font-weight: 700; color: var(--navy); }
+  .profile .role { font-size: 13px; color: var(--sub); margin-bottom: 12px; }
+  .profile p { font-size: 15px; margin-bottom: 10px; }
+  /* contact */
+  #contact { background: var(--pale); text-align: center; }
+  .tel { font-size: 34px; font-weight: 700; color: var(--navy); text-decoration: none; display: block; margin: 4px 0 6px; }
+  .mail { font-size: 17px; }
+  .sns { margin-top: 20px; font-size: 14px; color: var(--sub); }
+  .sns a { margin: 0 8px; }
+
+  footer { padding: 28px 0; font-size: 12px; color: var(--sub); }
+  footer .wrap { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; }
+  footer img { height: 40px; vertical-align: middle; margin-right: 8px; }
+
+  @media (max-width: 720px) {
+    nav ul { display: none; }
+    section { padding: 56px 0; }
+    .two, .price, .facts, .docs, .case-row, .steps { grid-template-columns: 1fr; }
+    .price img { max-width: 240px; }
+    .profile { grid-template-columns: 1fr; }
+    .gallery { grid-template-columns: repeat(2, 1fr); }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="logo" href="#"><img src="logo-emblem.png" alt="">イマドキインフォ</a>
+    <ul>
+      <li><a href="#merit">できること</a></li>
+      <li><a href="#case">調査の例</a></li>
+      <li><a href="#price">流れ・料金</a></li>
+      <li><a href="#about">体制・代表</a></li>
+      <li><a href="#contact">お問い合わせ</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <h1>外壁調査の<em>「人手」</em>と<em>「足場代」</em>、<br>どちらも減らします。</h1>
+    <p>赤外線カメラとドローンで外壁全体を撮影し、写真・熱画像・位置図の資料にまとめます。御社は確認と判定だけ。名古屋市・愛知県全域に対応します。</p>
+    <div class="btns">
+      <a href="#contact" class="btn">相談する</a>
+      <a href="#case" class="btn ghost">調査の例を見る</a>
+    </div>
+  </div>
+</header>
+
+<section id="merit">
+  <div class="wrap">
+    <h2>御社のお手間を、こう減らします</h2>
+    <div class="two">
+      <div class="card">
+        <p class="who">管理会社様</p>
+        <h3>手間は増やさず、提案に根拠を。</h3>
+        <ul>
+          <li>現地の確認から資料づくりまで当方で行います</li>
+          <li>傷みの場所と範囲を、オーナー様にそのままお見せできます</li>
+          <li>工事会社と利害のない中立の資料。工事は御社のお取引先のままです</li>
+        </ul>
+      </div>
+      <div class="card">
+        <p class="who">建築士事務所・調査会社様</p>
+        <h3>人手不足の分を、撮影と資料で。</h3>
+        <ul>
+          <li>撮影・解析・資料化は当方で。判定と報告に集中していただけます</li>
+          <li>撮影条件・番号対応・位置図・一覧表まで、判定に使える形でお渡しします</li>
+          <li>足場が要らない分、施主様が出しやすい金額でご提案いただけます</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="case">
+  <div class="wrap">
+    <h2>調査の例</h2>
+    <p class="lead">木造2階建て・モルタル外壁の調査（2026年11月・自社調査）から抜粋しています。</p>
+    <div class="cases">
+      <div class="case">
+        <img src="case-photo.jpg" alt="赤外線画像と可視画像の対比" loading="lazy">
+        <p><b>熱画像と写真を、同じ番号で対応づけます。</b>温度の低い範囲（浮き・含水の疑い）と、目で見えるひび割れを1枚で確認できます。</p>
+      </div>
+      <div class="case-row">
+        <div class="case">
+          <img src="case-analysis.jpg" alt="赤外線解析結果" loading="lazy">
+          <p><b>温度差を数値で示します。</b>角度を変えた2枚で同じ位置に出るかを確かめ、撮影条件も記録します。</p>
+        </div>
+        <div class="case">
+          <img src="case-map.jpg" alt="劣化位置図" loading="lazy">
+          <p><b>立面図に位置を落とします。</b>どこを、どの範囲で補修すべきかが、図面でひと目でわかります。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="price">
+  <div class="wrap">
+    <h2>ご依頼の流れ</h2>
+    <ol class="steps">
+      <li><b>ご相談</b>お電話・メールで建物の概要を伺います</li>
+      <li><b>現地確認・お見積り</b>撮影できる位置と条件を確認します（無料）</li>
+      <li><b>撮影</b>天候の良い日に1〜2日。足場は使いません</li>
+      <li><b>資料のお渡し</b>熱画像・写真・位置図・一覧表にまとめてお渡しします</li>
+    </ol>
+
+    <h2 style="margin-top:64px">料金の目安</h2>
+    <p class="big"><b>150円/㎡〜</b>最低料金5万円。名古屋市内は交通費込み、市外は実費です。</p>
+    <p class="note">初めてご依頼いただく方には、名古屋市内の建物に限り、地上の赤外線カメラでの調査をお試し価格でお受けしています（先着3棟・2027年1〜3月実施）。お問い合わせの際に「お試し希望」とお伝えください。</p>
+    <div class="docs">
+      <a class="doc" href="flyer.pdf" target="_blank" rel="noopener"><b>外壁調査のご案内</b><span>A4・5ページ・2026年12月版</span></a>
+      <a class="doc" href="sales-deck.pdf" target="_blank" rel="noopener"><b>協力会社様向け資料</b><span>15ページ・2026年12月版</span></a>
+      <a class="doc" href="#contact"><b>相談する</b><span>お電話・メール</span></a>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <h2>体制</h2>
+    <ul class="facts">
+      <li>二等無人航空機操縦士<small>目視外・夜間 限定解除（<a href="license.jpg" target="_blank" rel="noopener">技能証明書</a>）</small></li>
+      <li>赤外線建物診断技能師<small>TERS 2026年10月 合格</small></li>
+      <li>第二種電気工事士<small>太陽光パネルの赤外線点検にも対応</small></li>
+      <li>国土交通省 飛行許可・承認<small>包括（DID上空・目視外・30m未満の近接飛行）</small></li>
+      <li>機材<small>赤外線ドローン（Mavic 3T／Matrice 4T）を案件に合わせて手配、御社の機体での対応も可。地上用赤外線カメラ保有</small></li>
+      <li>賠償責任保険 加入<small>業務用・1事故1億円・免責なし（被保険者証をご提示できます）</small></li>
+      <li>事業継続力強化計画 認定<small>中部経済産業局（2026年10月）</small></li>
+      <li>適格請求書発行事業者<small>T6810003618032</small></li>
+    </ul>
+    <p class="note">協力会社としては、繁忙期の応援や地上撮影だけ、小さなスポット案件からお引き受けします。御社のお客様への直接営業はいたしません。秘密保持契約（NDA）にも対応します。</p>
+    <div class="gallery">
+      <figure><img src="chirihama-beach.jpeg" alt="千里浜の空撮" loading="lazy"><figcaption>千里浜（石川県）</figcaption></figure>
+      <figure><img src="shonai-river.jpeg" alt="庄内川の空撮" loading="lazy"><figcaption>庄内川（名古屋市）</figcaption></figure>
+      <figure><img src="kouri-bridge.jpeg" alt="古宇利大橋の空撮" loading="lazy"><figcaption>古宇利大橋（沖縄県）</figcaption></figure>
+      <figure><img src="gujo-hachiman-castle.jpeg" alt="郡上八幡城の空撮" loading="lazy"><figcaption>郡上八幡城（岐阜県）</figcaption></figure>
+    </div>
+    <p class="note">空撮の実績です（累計64回・11.3時間の飛行）。PR動画などの空撮もご相談ください。</p>
+  </div>
+</section>
+
+<section id="profile">
+  <div class="wrap">
+    <h2>代表について</h2>
+    <div class="profile">
+      <img src="profile.jpg" alt="調査中の代表 日比野">
+      <div>
+        <p class="name">日比野 将至</p>
+        <p class="role">イマドキインフォ 代表／2026年8月 名古屋市中川区で開業</p>
+        <p>お問い合わせから撮影、資料のご説明まで、私が一人で担当します。窓口と現場が同じなので、ご要望がそのまま現場に伝わり、話が早く済みます。</p>
+        <p>建物の設備管理の仕事で、点検の現場と、報告書を受け取る側の両方を経験してきました。「受け取った人がそのまま使える資料」を作ることを何より大切にしています。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <h2>お問い合わせ</h2>
+    <p>お電話・メールでお気軽にどうぞ。</p>
+    <a class="tel" href="tel:07038645537">070-3864-5537</a>
+    <a class="mail" href="mailto:imadoki.doron@gmail.com">imadoki.doron@gmail.com</a>
+    <p class="sns"><a href="https://x.com/m_h8994" target="_blank" rel="noopener">X</a>／<a href="https://note.com/dreamy_shrew7682" target="_blank" rel="noopener">note</a></p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span><img src="keizokuryoku-logo.jpg" alt="事業継続力強化計画 認定ロゴマーク" onerror="this.style.display='none'">事業継続力強化計画 認定（2026中部継強単認第786号）</span>
+    <span>© 2026 イマドキインフォ　名古屋市中川区</span>
+  </div>
+</footer>
+
+</body>
+</html>
